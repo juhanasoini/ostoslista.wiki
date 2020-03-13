@@ -5,5 +5,5 @@
 * Käyttäjä voi luoda määräämättömän määrän listoja, poistaa ja nimetä uudelleen omistamiaan listoja, jakaa listoja muille ja tietenkin lisätä listoille kohtia.
 * Kohtia voi merkitä valmiiksi, palauttaa ei-valmiiksi, poistaa. 
 * Valmiiksi merkityt kohdat voi poistaa massana
-* Listan jakaminen onnistuu sähköpostiosoitten perusteella toiselle jo rekisteröityneelle tilille
+* Listan jakaminen onnistuu sähköpostiosoitteen perusteella toiselle jo rekisteröityneelle tilille
 * Listojen sisältö päivittyy 10 sekunnin välein
