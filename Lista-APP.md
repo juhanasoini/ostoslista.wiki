@@ -9,3 +9,4 @@
 * Listojen sisältö päivittyy 10 sekunnin välein
 
 https://js-shoppinglist.herokuapp.com/
+HUOM. Herokun ilmaisetpalvelut ovat horroksessa jos niitä ei käytä. Ensimmäinen lataus saattaa kestää pitkään.
