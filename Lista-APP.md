@@ -7,3 +7,5 @@
 * Valmiiksi merkityt kohdat voi poistaa massana
 * Listan jakaminen onnistuu sähköpostiosoitteen perusteella toiselle jo rekisteröityneelle tilille
 * Listojen sisältö päivittyy 10 sekunnin välein
+
+https://js-shoppinglist.herokuapp.com/
